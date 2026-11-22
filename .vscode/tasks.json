@@ -159,6 +159,40 @@
         "cwd": "${workspaceFolder}\\Lecture\\W4\\W04C06"
       },
       "problemMatcher": []
+    },
+    {
+      "label": "Build W06C04",
+      "type": "process",
+      "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+      "args": [
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "-I",
+        "${workspaceFolder}\\Lecture\\W6\\W06C04\\Header",
+        "${workspaceFolder}\\Lecture\\W6\\W06C04\\Source\\main.cpp",
+        "${workspaceFolder}\\Lecture\\W6\\W06C04\\Source\\Employee.cpp",
+        "${workspaceFolder}\\Lecture\\W6\\W06C04\\Source\\SalariedEmployee.cpp",
+        "${workspaceFolder}\\Lecture\\W6\\W06C04\\Source\\CommissionEmployee.cpp",
+        "${workspaceFolder}\\Lecture\\W6\\W06C04\\Source\\BasePlusCommissionEmployee.cpp",
+        "-o",
+        "${workspaceFolder}\\Lecture\\W6\\W06C04\\W06C04.exe"
+      ],
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "Run W06C04",
+      "type": "process",
+      "command": "${workspaceFolder}\\Lecture\\W6\\W06C04\\W06C04.exe",
+      "dependsOn": "Build W06C04",
+      "dependsOrder": "sequence",
+      "options": {
+        "cwd": "${workspaceFolder}\\Lecture\\W6\\W06C04"
+      },
+      "problemMatcher": []
     }
   ]
 }
